@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ManeBit Games</title>
+<meta name="description" content="ManeBit Games makes mobile games. Circuit Merge, a neon merge puzzle for Android, is coming soon.">
+<meta name="theme-color" content="#0d1019">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='226 225 1480 1480'%3E%3Cg fill='%23ff6400'%3E%3Cpath d='M384 404 737 558 902 733 831 804 681 648 438 541zM1548 404 1195 558 1030 733 1101 804 1251 648 1494 541zM966 797l74 75-74 76-74-76zM276 583 635 739 966 1086 1297 739 1656 583 1505 943V1323L1200 1526V1128L1303 1024V1334L1402 1269V928L1463 779 1354 825 966 1234 578 825 469 779 530 928V1269L629 1334V1024L732 1128V1526L427 1323V943z'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+:root{--back:#0d1019;--ink:#f4f6fa;--soft:#a9b1c1;--orange:#ff6400;--line:#262c3a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--back);color:var(--ink);font:1.0625rem/1.6 Roboto,"Segoe UI",system-ui,sans-serif}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+.top{display:flex;justify-content:flex-end;padding-top:1rem}
+button{font:inherit;font-size:.95rem;color:var(--soft);background:none;border:0;padding:.7rem .4rem;cursor:pointer;text-decoration:underline;text-underline-offset:.25em}
+button:hover{color:var(--ink)}
+.brand{padding:2.5rem 0 5rem;text-align:center}
+.brand svg{width:min(15rem,56vw);height:auto;fill:var(--orange)}
+h1{margin:1.8rem 0 0;font-size:clamp(2.1rem,8.4vw,4rem);line-height:1.05;font-weight:700}
+.brand p{margin:.5rem 0 0;color:var(--orange);font-size:clamp(1.05rem,3.6vw,1.6rem)}
+.game{border-top:1px solid var(--line);padding:3.5rem 0 4.5rem;display:grid;gap:2.5rem;align-items:center}
+.head{display:flex;gap:1.1rem;align-items:center}
+.head img{width:5rem;height:5rem;border-radius:1.1rem}
+h2{margin:0;font-size:1.9rem;line-height:1.15}
+.about .when{margin:.25rem 0 0;color:var(--orange)}
+.about p{max-width:34rem;color:#d3d9e4}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}
+.shots img{display:block;width:100%;height:auto;border-radius:.9rem;border:1px solid var(--line)}
+footer{border-top:1px solid var(--line);padding:1.8rem 0 3rem;color:var(--soft);display:flex;flex-wrap:wrap;gap:.6rem 2rem}
+footer a{text-underline-offset:.25em}footer a:hover{color:var(--ink)}
+[lang=en] [data-l=es],[lang=es] [data-l=en]{display:none}
+@media(min-width:56rem){.game{grid-template-columns:5fr 6fr;gap:4rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><button type="button" id="lang"><span data-l="en">Español</span><span data-l="es">English</span></button></div>
+
+<header class="brand">
+<svg viewBox="276 404 1380 1122" aria-hidden="true"><path d="M384 404 737 558 902 733 831 804 681 648 438 541zM1548 404 1195 558 1030 733 1101 804 1251 648 1494 541zM966 797l74 75-74 76-74-76zM276 583 635 739 966 1086 1297 739 1656 583 1505 943V1323L1200 1526V1128L1303 1024V1334L1402 1269V928L1463 779 1354 825 966 1234 578 825 469 779 530 928V1269L629 1334V1024L732 1128V1526L427 1323V943z"/></svg>
+<h1>MANEBIT GAMES</h1>
+<p><span data-l="en">Mobile games</span><span data-l="es">Juegos para móvil</span></p>
+</header>
+
+<main class="game">
+<div class="about">
+<div class="head">
+<img src="img/circuitmerge.png" width="192" height="192" alt="">
+<div>
+<h2>Circuit Merge</h2>
+<p class="when"><span data-l="en">Coming soon to Android</span><span data-l="es">Próximamente en Android</span></p>
+</div>
+</div>
+<p><span data-l="en">Place glowing nodes on the board. When three or more matching nodes touch, they merge into a higher one, and a good move can set off a whole chain.</span><span data-l="es">Coloca nodos de neón en el tablero. Cuando se juntan tres o más iguales, se fusionan en uno superior, y una buena jugada puede provocar toda una cadena.</span></p>
+<p><span data-l="en">Play 30 levels, Endless or Time Attack, and change the look and music with seven complete themes. Free, with ads.</span><span data-l="es">Juega 30 niveles, Infinito o Contrarreloj, y cambia el aspecto y la música con siete temas completos. Gratis, con anuncios.</span></p>
+<p><a href="circuitmerge/"><span data-l="en">Circuit Merge privacy policy</span><span data-l="es">Política de privacidad de Circuit Merge</span></a></p>
+</div>
+<div class="shots">
+<img src="img/en_1.webp" width="540" height="960" alt="Circuit Merge">
+<img src="img/en_2.webp" width="540" height="960" alt="">
+<img src="img/en_3.webp" width="540" height="960" alt="">
+</div>
+</main>
+
+<footer><span>ManeBit Games</span><a href="mailto:manebitgames@gmail.com">manebitgames@gmail.com</a></footer>
+</div>
+<script>
+const page = document.documentElement;
+function setLanguage(lang) {
+  page.lang = lang;
+  document.querySelectorAll('.shots img').forEach((img, i) => { img.src = `img/${lang}_${i + 1}.webp`; });
+}
+setLanguage((navigator.language || 'en').startsWith('es') ? 'es' : 'en');
+document.getElementById('lang').onclick = () => setLanguage(page.lang === 'es' ? 'en' : 'es');
+</script>
+</body>
+</html>
